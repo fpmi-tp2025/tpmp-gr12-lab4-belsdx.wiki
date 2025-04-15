@@ -11,3 +11,9 @@ Welcome to the tpmp-gr12-lab4-belsdx wiki!
 ![lab4(5) drawio](https://github.com/user-attachments/assets/cd8eed8e-204d-45c5-b9a2-4222213fd3f1)
 
 ![lab4(5)-第 2 页 drawio](https://github.com/user-attachments/assets/9aecdf63-f2bd-410e-8052-12474b5f197d)
+
+![lab4(5)-第 3 页 drawio](https://github.com/user-attachments/assets/f26bc570-adae-4a8b-847d-d56f7c300ef1)
+
+![lab4(5)-第 4 页 drawio](https://github.com/user-attachments/assets/95daeaee-ea6e-4447-ae10-1f53f393a975)
+
+![lab4(5)-第 5 页 drawio](https://github.com/user-attachments/assets/b60a9c36-7fa2-49ea-9f68-890d8cd038c0)
